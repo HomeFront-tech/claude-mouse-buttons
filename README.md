@@ -25,6 +25,9 @@ cd claude-mouse-buttons
 ./install.sh
 ```
 
+No git? On the repository's page choose **Code > Download ZIP**, unzip it, and in Terminal run
+`cd ~/Downloads/claude-mouse-buttons-main && bash install.sh`.
+
 That sets up the wheel click and the rear thumb button, and restarts Hammerspoon. The first time, macOS asks
 you to let Hammerspoon control the computer: **System Settings > Privacy & Security > Accessibility**, switch
 **Hammerspoon** on. The buttons start by themselves a few seconds later.
